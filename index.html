@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TicketMatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page">
+
+<header class="header">
+    <nav class="nav">
+        <h1 class="logo">TicketMatch</h1>
+        <ul class="nav-menu">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Matches</a></li>
+            <li><a href="#">Mes Réservations</a></li>
+            <li style="background-color: white; color: #27AE60; padding: 5px 10px; border-radius: 5px; font-weight: bold; margin-left: 10px;">
+                Réservations : <span id="reservation-counter">0</span>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+
+<section class="match-section">
+    <h2>Prochain match</h2>
+    <p>FC VOID vs Raja Club</p>
+    <p>15/03/2025</p>
+</section>
+
+<section class="club-section">
+    <h2>À propos du club</h2>
+    <p>Bienvenue sur TicketMatch, la plateforme pour réserver vos billets de match facilement.</p>
+</section>
+
+<section class="form-section">
+
+<h2>Réserver un billet</h2>
+
+<form class="reservation-form">
+
+<label for="name">Nom</label>
+<input type="text" id="name" required>
+
+<label for="email">Email</label>
+<input type="email" id="email" required>
+
+<label for="match">Sélectionnez un match</label>
+<select id="match">
+<option>FC VOID vs Raja Club — 15/03/2025</option>
+<option>FC VOID vs Wydad AC — 22/03/2025</option>
+<option>FC VOID vs AS FAR — 05/04/2025</option>
+</select>
+
+<label for="phone">Téléphone</label>
+<input type="tel" id="phone" required>
+
+<label for="tickets">Nombre de billets</label>
+<input type="number" id="tickets" min="1" max="10">
+
+<label for="message">Message</label>
+<textarea id="message"></textarea>
+
+<label class="checkbox">
+<input type="checkbox" required>
+J'accepte les conditions
+</label>
+
+<button type="submit" class="btn-submit">Réserver le ticket</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2025 TicketMatch — Tous droits réservés</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html> 
